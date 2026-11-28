@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+        name="description"
+        content="NEXUS GAMING - Profesyonel gaming setup ürünleri, RGB aksesuarlar, mousepad, kulaklık standları ve masa aksesuarları."
+    >
+    <title>NEXUS GAMING | Gaming Setup Mağazası</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Orbitron:wght@500;600;700;800;900&display=swap"
+        rel="stylesheet"
+    >
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- BACKGROUND EFFECTS -->
+<div class="background-grid"></div>
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div class="container top-bar-content">
+        <div class="top-left">
+            <span>
+                <i class="fa-solid fa-bolt"></i>
+                Yeni üyeye özel %10 indirim
+            </span>
+        </div>
+        <div class="top-right">
+            <span>
+                <i class="fa-solid fa-truck-fast"></i>
+                1.500 TL üzeri ücretsiz kargo
+            </span>
+            <span>
+                <i class="fa-solid fa-headset"></i>
+                7/24 Destek
+            </span>
+        </div>
+    </div>
+</div>
+
+<!-- HEADER -->
+<header class="main-header" id="mainHeader">
+    <div class="container header-inner">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menü">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+        <a href="#" class="logo" data-page="home">
+            <div class="logo-icon">
+                <i class="fa-solid fa-gamepad"></i>
+            </div>
+            <div class="logo-text">
+                <strong>NEXUS</strong>
+                <span>GAMING</span>
+            </div>
+        </a>
+
+        <div class="header-search">
+            <div class="search-wrapper">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Ürün, marka veya kategori ara..."
+                    autocomplete="off"
+                >
+                <button class="search-shortcut" type="button">CTRL K</button>
+            </div>
+            <div class="search-results" id="searchResults"></div>
+        </div>
+
+        <div class="header-actions">
+            <button class="header-action" id="accountBtn">
+                <i class="fa-regular fa-user"></i>
+                <span>
+                    <small id="accountGreeting">Hesabım</small>
+                    <strong id="accountStatusText">Giriş Yap</strong>
+                </span>
+            </button>
+
+            <button class="header-icon-btn" id="favoriteHeaderBtn" title="Favorilerim">
+                <i class="fa-regular fa-heart"></i>
+                <b id="favoriteCount">0</b>
+            </button>
+
+            <button class="header-icon-btn cart-trigger" id="cartBtn" title="Sepetim">
+                <i class="fa-solid fa-bag-shopping"></i>
+                <b id="cartCount">0</b>
+            </button>
+        </div>
+    </div>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="navigation" id="navigation">
+    <div class="container nav-inner">
+        <div class="category-menu">
+            <button class="category-menu-btn" id="categoryMenuBtn">
+                <i class="fa-solid fa-bars-staggered"></i>
+                Tüm Kategoriler
+                <i class="fa-solid fa-chevron-down"></i>
+            </button>
+
+            <div class="category-dropdown" id="categoryDropdown">
+                <button data-category="Tümü">
+                    <i class="fa-solid fa-border-all"></i>
+                    Tüm Ürünler
+                </button>
+                <button data-category="RGB">
+                    <i class="fa-solid fa-lightbulb"></i>
+                    RGB & Aydınlatma
+                </button>
+                <button data-category="Mousepad">
+                    <i class="fa-solid fa-table"></i>
+                    Mousepad
+                </button>
+                <button data-category="Kulaklık">
+                    <i class="fa-solid fa-headphones"></i>
+                    Kulaklık
+                </button>
+                <button data-category="Stand">
+                    <i class="fa-solid fa-headset"></i>
+                    Kulaklık Standı
+                </button>
+                <button data-category="Masa">
+                    <i class="fa-solid fa-desktop"></i>
+                    Masa Aksesuarları
+                </button>
+                <button data-category="Kablo">
+                    <i class="fa-solid fa-plug"></i>
+                    Kablo Yönetimi
+                </button>
+            </div>
+        </div>
+
+        <div class="nav-links">
+            <a href="#products" data-category-link="Tümü">Mağaza</a>
+            <a href="#products" data-category-link="RGB">RGB</a>
+            <a href="#products" data-category-link="Mousepad">Mousepad</a>
+            <a href="#products" data-category-link="Kulaklık">Kulaklık</a>
+            <a href="#products" data-category-link="Masa">Masa Aksesuarları</a>
+            <a href="#campaign">Kampanyalar</a>
+        </div>
+
+        <div class="nav-special">
+            <i class="fa-solid fa-fire"></i>
+            Haftanın Fırsatları
+        </div>
+    </div>
+</nav>
+
+<main>
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-particles"></div>
+    <div class="container hero-grid">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span></span>
+                NEXT LEVEL SETUP
+            </div>
+
+            <h1>
+                Setup'ını
+                <span>seviyenin ötesine</span>
+                taşı.
+            </h1>
+
+            <p>
+                Profesyonel oyuncular için tasarlanan RGB ürünler,
+                premium mousepad'ler, kulaklık standları ve setup
+                aksesuarlarıyla oyun alanını baştan yarat.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">
+                    Ürünleri Keşfet
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#campaign" class="btn btn-secondary">
+                    Kampanyaları Gör
+                </a>
+            </div>
+
+            <div class="hero-stats">
+                <div>
+                    <strong>2.500+</strong>
+                    <span>Ürün</span>
+                </div>
+                <div>
+                    <strong>98%</strong>
+                    <span>Memnuniyet</span>
+                </div>
+                <div>
+                    <strong>24/7</strong>
+                    <span>Destek</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-visual">
+            <div class="hero-ring ring-one"></div>
+            <div class="hero-ring ring-two"></div>
+
+            <div class="floating-card card-top">
+                <i class="fa-solid fa-bolt"></i>
+                <div>
+                    <strong>RGB SYNC</strong>
+                    <span>16.7M Colors</span>
+                </div>
+            </div>
+
+            <div class="gaming-monitor">
+                <div class="monitor-frame">
+                    <div class="monitor-screen">
+                        <div class="screen-grid"></div>
+                        <div class="screen-logo">
+                            <i class="fa-solid fa-gamepad"></i>
+                            <span>NEXUS</span>
+                        </div>
+                        <div class="screen-line line-one"></div>
+                        <div class="screen-line line-two"></div>
+                    </div>
+                </div>
+                <div class="monitor-stand"></div>
+                <div class="monitor-base"></div>
+            </div>
+
+            <div class="desk-surface"></div>
+            <div class="rgb-strip"></div>
+
+            <div class="floating-card card-bottom">
+                <div class="avatar-stack">
+                    <span>G</span>
+                    <span>N</span>
+                    <span>+</span>
+                </div>
+                <div>
+                    <strong>50K+ Gamer</strong>
+                    <span>Bize güveniyor</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+    <div class="container feature-grid">
+        <div class="feature-item">
+            <div class="feature-icon">
+                <i class="fa-solid fa-truck-fast"></i>
+            </div>
+            <div>
+                <h3>Hızlı Kargo</h3>
+                <p>Aynı gün kargoya teslim</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">
+                <i class="fa-solid fa-shield-halved"></i>
+            </div>
+            <div>
+                <h3>Güvenli Alışveriş</h3>
+                <p>256-bit SSL güvenliği</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">
+                <i class="fa-solid fa-rotate-left"></i>
+            </div>
+            <div>
+                <h3>Kolay İade</h3>
+                <p>14 gün içinde ücretsiz iade</p>
+            </div>
+        </div>
+
+        <div class="feature-item">
+            <div class="feature-icon">
+                <i class="fa-solid fa-headset"></i>
+            </div>
+            <div>
+                <h3>Uzman Destek</h3>
+                <p>Her zaman yanınızdayız</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CATEGORIES -->
+<section class="categories section-padding">
+    <div class="container">
+        <div class="section-heading">
+            <div>
+                <span class="section-kicker">KATEGORİLER</span>
+                <h2>
+                    Setup'ını
+                    <span>özelleştir</span>
+                </h2>
+            </div>
+
+            <button class="text-btn" id="allCategoriesBtn">
+                Tüm kategoriler
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+        </div>
+
+        <div class="category-cards">
+            <button class="category-card rgb-card" data-category="RGB">
+                <div class="category-card-bg"></div>
+                <div class="category-icon">
+                    <i class="fa-solid fa-lightbulb"></i>
+                </div>
+                <div class="category-info">
+                    <h3>RGB & Aydınlatma</h3>
+                    <span>128 ürün</span>
+                </div>
+                <i class="fa-solid fa-arrow-right category-arrow"></i>
+            </button>
+
+            <button class="category-card" data-category="Mousepad">
+                <div class="category-card-bg mousepad-bg"></div>
+                <div class="category-icon">
+                    <i class="fa-solid fa-table"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Mousepad</h3>
+                    <span>96 ürün</span>
+                </div>
+                <i class="fa-solid fa-arrow-right category-arrow"></i>
+            </button>
+
+            <button class="category-card" data-category="Kulaklık">
+                <div class="category-card-bg headset-bg"></div>
+                <div class="category-icon">
+                    <i class="fa-solid fa-headphones"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Kulaklık</h3>
+                    <span>74 ürün</span>
+                </div>
+                <i class="fa-solid fa-arrow-right category-arrow"></i>
+            </button>
+
+            <button class="category-card" data-category="Masa">
+                <div class="category-card-bg desk-bg"></div>
+                <div class="category-icon">
+                    <i class="fa-solid fa-desktop"></i>
+                </div>
+                <div class="category-info">
+                    <h3>Masa Aksesuarları</h3>
+                    <span>156 ürün</span>
+                </div>
+                <i class="fa-solid fa-arrow-right category-arrow"></i>
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- CAMPAIGN BANNER -->
+<section class="campaign section-padding" id="campaign">
+    <div class="container">
+        <div class="campaign-box">
+            <div class="campaign-content">
+                <span class="campaign-label">
+                    <i class="fa-solid fa-fire"></i>
+                    SINIRLI SÜRE
+                </span>
+
+                <h2>
+                    RGB Setup
+                    <strong>Günleri</strong>
+                </h2>
+
+                <p>
+                    Seçili gaming ürünlerinde %35'e varan indirim.
+                    Setup'ını şimdi yenile.
+                </p>
+
+                <div class="countdown" id="countdown">
+                    <div>
+                        <strong id="days">02</strong>
+                        <span>Gün</span>
+                    </div>
+                    <b>:</b>
+                    <div>
+                        <strong id="hours">14</strong>
+                        <span>Saat</span>
+                    </div>
+                    <b>:</b>
+                    <div>
+                        <strong id="minutes">38</strong>
+                        <span>Dakika</span>
+                    </div>
+                    <b>:</b>
+                    <div>
+                        <strong id="seconds">09</strong>
+                        <span>Saniye</span>
+                    </div>
+                </div>
+
+                <button class="btn btn-primary" id="campaignBtn">
+                    Fırsatları İncele
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </div>
+
+            <div class="campaign-visual">
+                <div class="neon-circle"></div>
+                <div class="campaign-product">
+                    <div class="product-floating">
+                        <div class="product-light"></div>
+                        <div class="product-surface">
+                            <span>NEXUS</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="sale-badge">
+                    <strong>%35</strong>
+                    <span>İNDİRİM</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products-section section-padding" id="products">
+    <div class="container">
+        <div class="section-heading products-heading">
+            <div>
+                <span class="section-kicker">MAĞAZA</span>
+                <h2>
+                    Öne çıkan
+                    <span>ürünler</span>
+                </h2>
+            </div>
+
+            <div class="product-controls">
+                <button class="filter-toggle" id="filterToggle">
+                    <i class="fa-solid fa-sliders"></i>
+                    Filtrele
+                </button>
+
+                <select id="sortSelect">
+                    <option value="featured">Öne Çıkanlar</option>
+                    <option value="price-low">Fiyat: Düşükten Yükseğe</option>
+                    <option value="price-high">Fiyat: Yüksekten Düşüğe</option>
+                    <option value="rating">En Yüksek Puan</option>
+                    <option value="discount">En Çok İndirim</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="products-layout">
+            <!-- SIDEBAR -->
+            <aside class="filter-sidebar" id="filterSidebar">
+                <div class="filter-header">
+                    <h3>Filtrele</h3>
+                    <button id="clearFilters">Temizle</button>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Kategoriler</h4>
+
+                    <label class="checkbox-row">
+                        <input type="checkbox" value="RGB" class="category-filter">
+                        <span>RGB & Aydınlatma</span>
+                        <b>3</b>
+                    </label>
+
+                    <label class="checkbox-row">
+                        <input type="checkbox" value="Mousepad" class="category-filter">
+                        <span>Mousepad</span>
+                        <b>2</b>
+                    </label>
+
+                    <label class="checkbox-row">
+                        <input type="checkbox" value="Kulaklık" class="category-filter">
+                        <span>Kulaklık</span>
+                        <b>1</b>
+                    </label>
+
+                    <label class="checkbox-row">
+                        <input type="checkbox" value="Stand" class="category-filter">
+                        <span>Kulaklık Standı</span>
+                        <b>2</b>
+                    </label>
+
+                    <label class="checkbox-row">
+                        <input type="checkbox" value="Masa" class="category-filter">
+                        <span>Masa Aksesuarları</span>
+                        <b>3</b>
+                    </label>
+
+                    <label class="checkbox-row">
+                        <input type="checkbox" value="Kablo" class="category-filter">
+                        <span>Kablo Yönetimi</span>
+                        <b>1</b>
+                    </label>
+                </div>
+
+                <div class="filter-divider"></div>
+
+                <div class="filter-group">
+                    <h4>Fiyat Aralığı</h4>
+                    <div class="range-values">
+                        <span id="minPriceLabel">0 TL</span>
+                        <span id="maxPriceLabel">5.000 TL</span>
+                    </div>
+                    <input
+                        type="range"
+                        min="0"
+                        max="5000"
+                        step="50"
+                        value="5000"
+                        id="priceRange"
+                    >
+                </div>
+
+                <div class="filter-divider"></div>
+
+                <div class="filter-group">
+                    <h4>Puan</h4>
+                    <label class="rating-filter">
+                        <input type="radio" name="rating" value="4">
+                        <span class="stars">★★★★★</span>
+                        <span>4+ ve üzeri</span>
+                    </label>
+                    <label class="rating-filter">
+                        <input type="radio" name="rating" value="3">
+                        <span class="stars">★★★★☆</span>
+                        <span>3+ ve üzeri</span>
+                    </label>
+                    <label class="rating-filter">
+                        <input type="radio" name="rating" value="2">
+                        <span class="stars">★★★☆☆</span>
+                        <span>2+ ve üzeri</span>
+                    </label>
+                </div>
+            </aside>
+
+            <!-- PRODUCTS AREA -->
+            <div class="products-area">
+                <div class="active-filters" id="activeFilters"></div>
+
+                <div class="products-top">
+                    <span id="productResultCount">12 ürün gösteriliyor</span>
+                    <button id="viewToggle" class="view-toggle" title="Görünümü Değiştir">
+                        <i class="fa-solid fa-grip"></i>
+                        <i class="fa-solid fa-list"></i>
+                    </button>
+                </div>
+
+                <div class="product-grid" id="productGrid"></div>
+
+                <div class="load-more-container">
+                    <button class="btn load-more-btn" id="loadMoreBtn">
+                        Daha Fazla Ürün Göster
+                        <i class="fa-solid fa-chevron-down"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER -->
+<section class="newsletter section-padding">
+    <div class="container">
+        <div class="newsletter-box">
+            <div class="newsletter-icon">
+                <i class="fa-regular fa-envelope"></i>
+            </div>
+
+            <div class="newsletter-content">
+                <span class="section-kicker">NEXUS CLUB</span>
+                <h2>
+                    Gaming dünyasından
+                    <span>geri kalma.</span>
+                </h2>
+                <p>
+                    Yeni ürünler, özel indirimler ve setup önerileri
+                    doğrudan e-posta adresine gelsin.
+                </p>
+            </div>
+
+            <form class="newsletter-form" id="newsletterForm">
+                <input
+                    type="email"
+                    id="newsletterEmail"
+                    placeholder="E-posta adresin"
+                    required
+                >
+                <button type="submit" class="btn btn-primary">
+                    Katıl
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <div class="logo-icon">
+                        <i class="fa-solid fa-gamepad"></i>
+                    </div>
+                    <div class="logo-text">
+                        <strong>NEXUS</strong>
+                        <span>GAMING</span>
+                    </div>
+                </a>
+                <p>
+                    Gaming setup deneyimini bir üst seviyeye
+                    taşımak için ihtiyacın olan her şey.
+                </p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                    <a href="#" aria-label="Youtube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#" aria-label="Twitch"><i class="fa-brands fa-twitch"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-column">
+                <h3>Mağaza</h3>
+                <a href="#products" data-category-link="Tümü">Tüm Ürünler</a>
+                <a href="#products" data-category-link="RGB">RGB Ürünler</a>
+                <a href="#products" data-category-link="Mousepad">Mousepad</a>
+                <a href="#products" data-category-link="Kulaklık">Kulaklık</a>
+                <a href="#products" data-category-link="Masa">Masa Aksesuarları</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Yardım</h3>
+                <a href="#">Sipariş Takibi</a>
+                <a href="#">Kargo & Teslimat</a>
+                <a href="#">İade Politikası</a>
+                <a href="#">Sıkça Sorulanlar</a>
+                <a href="#">İletişim</a>
+            </div>
+
+            <div class="footer-column">
+                <h3>Kurumsal</h3>
+                <a href="#">Hakkımızda</a>
+                <a href="#">Kariyer</a>
+                <a href="#">Gizlilik Politikası</a>
+                <a href="#">Kullanım Koşulları</a>
+                <a href="#">KVKK</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 NEXUS GAMING. Tüm hakları saklıdır.</span>
+            <div class="payment-methods">
+                <span>VISA</span>
+                <span>mastercard</span>
+                <span>iyzico</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- CART DRAWER -->
+<div class="overlay" id="overlay"></div>
+
+<aside class="cart-drawer" id="cartDrawer">
+    <div class="drawer-header">
+        <div>
+            <span class="section-kicker">SEPETİM</span>
+            <h2>Ürünlerin</h2>
+        </div>
+        <button class="close-btn" id="closeCart">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <div class="cart-body" id="cartBody"></div>
+
+    <div class="cart-footer">
+        <div class="cart-subtotal">
+            <span>Ara Toplam</span>
+            <strong id="cartSubtotal">0 TL</strong>
+        </div>
+
+        <div class="cart-shipping" id="shippingNotice">
+            <i class="fa-solid fa-truck-fast"></i>
+            1.500 TL üzeri ücretsiz kargo
+        </div>
+
+        <button class="btn btn-primary checkout-btn" id="checkoutBtn">
+            Ödeme Adımına Geç
+            <i class="fa-solid fa-arrow-right"></i>
+        </button>
+
+        <button class="continue-shopping" id="continueShopping">
+            Alışverişe devam et
+        </button>
+    </div>
+</aside>
+
+<!-- QUICK VIEW MODAL -->
+<div class="modal-wrapper" id="quickViewModal">
+    <div class="modal product-modal">
+        <button class="modal-close" id="closeQuickView">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="quick-view-grid">
+            <div class="quick-image">
+                <img id="quickViewImage" src="" alt="">
+                <span class="quick-sale" id="quickViewSale">-20%</span>
+            </div>
+
+            <div class="quick-info">
+                <span class="product-category" id="quickViewCategory">RGB</span>
+                <h2 id="quickViewTitle">Ürün</h2>
+
+                <div class="product-rating">
+                    <span class="stars">★★★★★</span>
+                    <span id="quickViewRating">4.9</span>
+                    <span id="quickViewReviews">128 değerlendirme</span>
+                </div>
+
+                <p id="quickViewDescription">Premium gaming setup ürünü.</p>
+
+                <div class="quick-price">
+                    <del id="quickViewOldPrice">999 TL</del>
+                    <strong id="quickViewPrice">799 TL</strong>
+                </div>
+
+                <div class="quick-options">
+                    <div>
+                        <span>Renk</span>
+                        <div class="color-options" id="quickColorOptions">
+                            <button type="button" class="color-option active" title="Siyah"></button>
+                            <button type="button" class="color-option blue" title="Mavi"></button>
+                            <button type="button" class="color-option white" title="Beyaz"></button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quick-actions">
+                    <div class="quantity-box">
+                        <button type="button" id="quickMinus">-</button>
+                        <span id="quickQuantity">1</span>
+                        <button type="button" id="quickPlus">+</button>
+                    </div>
+
+                    <button type="button" class="btn btn-primary" id="quickAddCart">
+                        Sepete Ekle
+                        <i class="fa-solid fa-bag-shopping"></i>
+                    </button>
+                </div>
+
+                <div class="quick-benefits">
+                    <span>
+                        <i class="fa-solid fa-truck-fast"></i>
+                        Hızlı Kargo
+                    </span>
+                    <span>
+                        <i class="fa-solid fa-shield-halved"></i>
+                        Güvenli Ödeme
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- ACCOUNT MODAL -->
+<div class="modal-wrapper" id="accountModal">
+    <div class="modal account-modal">
+        <button class="modal-close" id="closeAccount">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- LOGIN / REGISTER VIEW -->
+        <div id="authFormsView">
+            <div class="account-icon">
+                <i class="fa-solid fa-user-astronaut"></i>
+            </div>
+
+            <span class="section-kicker">NEXUS ACCOUNT</span>
+            <h2 id="authTitle">Hesabına giriş yap</h2>
+            <p id="authSubtitle">
+                Siparişlerini, favorilerini ve kampanyalarını tek yerden yönet.
+            </p>
+
+            <div class="auth-tabs">
+                <button type="button" class="auth-tab active" data-auth-tab="login">Giriş Yap</button>
+                <button type="button" class="auth-tab" data-auth-tab="register">Kayıt Ol</button>
+            </div>
+
+            <!-- LOGIN FORM -->
+            <form id="loginForm">
+                <div class="input-group">
+                    <label>E-posta</label>
+                    <input type="email" id="loginEmail" placeholder="ornek@mail.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Şifre</label>
+                    <input type="password" id="loginPassword" placeholder="••••••••" required>
+                </div>
+                <button class="btn btn-primary full-btn" type="submit">
+                    Giriş Yap
+                    <i class="fa-solid fa-arrow-right"></i>
+                </button>
+            </form>
+
+            <!-- REGISTER FORM -->
+            <form id="registerForm" style="display: none;">
+                <div class="input-group">
+                    <label>Ad Soyad</label>
+                    <input type="text" id="registerName" placeholder="Adın Soyadın" required>
+                </div>
+                <div class="input-group">
+                    <label>E-posta</label>
+                    <input type="email" id="registerEmail" placeholder="ornek@mail.com" required>
+                </div>
+                <div class="input-group">
+                    <label>Şifre</label>
+                    <input type="password" id="registerPassword" placeholder="En az 6 karakter" minlength="6" required>
+                </div>
+                <button class="btn btn-primary full-btn" type="submit">
+                    Hesap Oluştur
+                    <i class="fa-solid fa-user-plus"></i>
+                </button>
+            </form>
+
+            <div class="account-divider">veya</div>
+
+            <button type="button" class="social-login" id="googleLoginBtn">
+                <i class="fa-brands fa-google"></i>
+                Google ile devam et
+            </button>
+        </div>
+
+        <!-- LOGGED IN PROFILE VIEW -->
+        <div id="accountProfileView" style="display: none;">
+            <div class="account-icon">
+                <i class="fa-solid fa-shield-cat"></i>
+            </div>
+            <span class="section-kicker">AKTİF OTURUM</span>
+            <h2 id="profileNameDisplay">Kullanıcı</h2>
+            <p id="profileEmailDisplay">ornek@mail.com</p>
+
+            <div class="profile-stats">
+                <div>
+                    <strong id="profileFavCount">0</strong>
+                    <span>Favori Ürün</span>
+                </div>
+                <div>
+                    <strong id="profileCartCount">0</strong>
+                    <span>Sepetteki Ürün</span>
+                </div>
+            </div>
+
+            <button type="button" class="btn btn-secondary full-btn logout-btn" id="logoutBtn">
+                <i class="fa-solid fa-right-from-bracket"></i>
+                Çıkış Yap
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- CHECKOUT / PAYMENT MODAL -->
+<div class="modal-wrapper" id="checkoutModal">
+    <div class="modal checkout-modal">
+        <button class="modal-close" id="closeCheckout">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <!-- PAYMENT FORM VIEW -->
+        <div id="checkoutFormView">
+            <span class="section-kicker">GÜVENLİ ÖDEME</span>
+            <h2>Kart Bilgileri</h2>
+            <p class="checkout-desc">Siparişini tamamlamak için teslimat ve kart bilgilerini gir.</p>
+
+            <div class="checkout-summary-box">
+                <div>
+                    <span>Toplam Tutar (Kargo Dahil)</span>
+                    <strong id="checkoutTotalAmount">0 TL</strong>
+                </div>
+                <span class="ssl-badge"><i class="fa-solid fa-lock"></i> 256-Bit SSL</span>
+            </div>
+
+            <form id="paymentForm">
+                <div class="input-group">
+                    <label>Teslimat Adresi</label>
+                    <input type="text" id="shippingAddress" placeholder="Mahalle, Sokak, No, İlçe / İl" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Kart Üzerindeki İsim</label>
+                    <input type="text" id="cardHolder" placeholder="AD SOYAD" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Kart Numarası</label>
+                    <input
+                        type="text"
+                        id="cardNumber"
+                        placeholder="0000 0000 0000 0000"
+                        maxlength="19"
+                        inputmode="numeric"
+                        required
+                    >
+                </div>
+
+                <div class="card-row">
+                    <div class="input-group">
+                        <label>Son Kullanma Tarihi</label>
+                        <input
+                            type="text"
+                            id="cardExpiry"
+                            placeholder="AA/YY"
+                            maxlength="5"
+                            inputmode="numeric"
+                            required
+                        >
+                    </div>
+
+                    <div class="input-group">
+                        <label>CVV / CVC</label>
+                        <input
+                            type="password"
+                            id="cardCvv"
+                            placeholder="•••"
+                            maxlength="3"
+                            inputmode="numeric"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary full-btn" id="completePaymentBtn">
+                    <i class="fa-solid fa-credit-card"></i>
+                    Ödemeyi Tamamla
+                </button>
+            </form>
+        </div>
+
+        <!-- PAYMENT SUCCESS VIEW -->
+        <div id="checkoutSuccessView" class="payment-success" style="display: none;">
+            <div class="success-icon">
+                <i class="fa-solid fa-check"></i>
+            </div>
+            <span class="section-kicker">SİPARİŞ ALINDI</span>
+            <h2>Ödeme Tamamlandı!</h2>
+            <p>
+                Siparişin başarıyla oluşturuldu ve hazırlanmaya başlandı.
+                Sipariş numaran: <strong id="orderNumberDisplay">#NX-2026</strong>
+            </p>
+            <button type="button" class="btn btn-primary full-btn" id="finishOrderBtn">
+                Alışverişe Devam Et
+            </button>
+        </div>
+    </div>
+</div>
+
+<!-- TOAST -->
+<div class="toast-container" id="toastContainer"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
